@@ -1,171 +1,375 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Akash Chaudhary | Backend Engineer</title>
-<meta name="description" content="Portfolio of Akash Chaudhary, backend engineer working with Java, Spring Boot, FastAPI, Kafka and Redis.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akash Chaudhary | Backend Software Engineer</title>
+  <meta name="description" content="Backend-focused Software Engineer building event-driven microservices with Java, Spring Boot, FastAPI, Kafka, Redis and AWS. Exploring GenAI, RAG and LLMs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-<div class="wrap">
-  <nav>
-    <a class="brand" href="#top"><b>~/</b>akash</a>
-    <div class="navlinks">
-      <a class="hide-s" href="#stack">Stack</a>
-      <a class="hide-s" href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-      <button class="toggle" id="theme" aria-label="Switch theme" title="Switch theme">◐</button>
-    </div>
-  </nav>
 
-  <header class="hero" id="top">
-    <div>
-      <div class="eyebrow"><span class="dot"></span> Open to work · Immediate joiner</div>
-      <h1>Akash<br><span>Chaudhary</span></h1>
-      <p class="lede">Backend engineer who builds microservices with Java, Spring Boot and FastAPI. I worked on a US stocks and mutual funds platform at Appreciate Wealth, and I'm now exploring GenAI with LLMs and RAG.</p>
-      <div class="cta">
-        <a class="btn primary" href="https://github.com/codewithAkash1326/" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://linkedin.com/in/akash1326" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" href="#contact">Get in touch</a>
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">akash<span>.dev</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#genai">GenAI</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">&#9680;</button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
       </div>
-    </div>
-    <div class="card-code" aria-label="Profile as an API response">
-      <div class="bar"><span>GET /akash</span><span class="ok">200 OK</span></div>
-<pre><span class="d">{</span>
-  <span class="k">"name"</span>: <span class="s">"Akash Chaudhary"</span>,
-  <span class="k">"role"</span>: <span class="s">"Backend Engineer"</span>,
-  <span class="k">"languages"</span>: <span class="d">[</span><span class="s">"Java"</span>, <span class="s">"Python"</span><span class="d">]</span>,
-  <span class="k">"frameworks"</span>: <span class="d">[</span><span class="s">"Spring Boot"</span>, <span class="s">"FastAPI"</span><span class="d">]</span>,
-  <span class="k">"infra"</span>: <span class="d">[</span><span class="s">"Kafka"</span>, <span class="s">"Redis"</span>, <span class="s">"AWS"</span><span class="d">]</span>,
-  <span class="k">"exploring"</span>: <span class="s">"GenAI, LLMs, RAG"</span>,
-  <span class="k">"openToWork"</span>: <span class="s">true</span>
-<span class="d">}</span></pre>
     </div>
   </header>
 
-  <section>
-    <div class="stats">
-      <div class="stat"><b>750+</b><p>DSA problems solved on LeetCode, GeeksforGeeks and Code360</p></div>
-      <div class="stat"><b>30%</b><p>Faster application loading through frontend and API tuning</p></div>
-      <div class="stat"><b>4★</b><p>C++ badge on HackerRank</p></div>
-    </div>
-  </section>
-
-  <section id="stack">
-    <div class="sec-head"><h2>Tech stack</h2><span>what I work with</span></div>
-    <div class="stack">
-      <div class="group"><h3>Languages</h3><div class="chips"><span class="chip hl">Java</span><span class="chip hl">Python</span><span class="chip">C++</span><span class="chip">JavaScript</span></div></div>
-      <div class="group"><h3>Backend</h3><div class="chips"><span class="chip hl">Spring Boot</span><span class="chip hl">FastAPI</span><span class="chip">JPA</span><span class="chip">Node.js</span><span class="chip">SQLAlchemy</span><span class="chip">REST APIs</span><span class="chip">JWT</span></div></div>
-      <div class="group"><h3>Data &amp; caching</h3><div class="chips"><span class="chip hl">Redis</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">MongoDB</span><span class="chip">Elasticsearch</span></div></div>
-      <div class="group"><h3>Messaging &amp; cloud</h3><div class="chips"><span class="chip hl">Apache Kafka</span><span class="chip">AWS SQS</span><span class="chip">Lambda</span><span class="chip">S3</span><span class="chip">EC2</span></div></div>
-      <div class="group"><h3>GenAI</h3><div class="chips"><span class="chip">LLMs</span><span class="chip">RAG</span><span class="chip">LangChain</span><span class="chip">Embeddings</span><span class="chip">Vector databases</span></div></div>
-      <div class="group"><h3>Frontend</h3><div class="chips"><span class="chip">Flutter</span><span class="chip">React.js</span><span class="chip">HTML</span><span class="chip">CSS</span></div></div>
-      <div class="group"><h3>Tools &amp; concepts</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Docker</span><span class="chip">Jira</span><span class="chip">Confluence</span><span class="chip">Cursor</span><span class="chip">Codex</span><span class="chip">Microservices</span><span class="chip">Event-driven architecture</span><span class="chip">System design</span></div></div>
-    </div>
-  </section>
-
-  <section id="experience">
-    <div class="sec-head"><h2>Experience</h2><span>fintech, B2B</span></div>
-    <div class="job">
-      <div class="when"><b>Aug 2025 – Jul 2026</b>Noida, India</div>
-      <div>
-        <h3>Software Engineer Intern</h3>
-        <p class="sub">Appreciate Wealth · US Stocks and Mutual Funds product</p>
-        <ul class="pts">
-          <li>Contributed to Flutter frontend modules and backend microservices for the US Stocks and Mutual Funds product, in a multi-tenant B2B architecture for fintech and digital wealth management.</li>
-          <li>Worked on market data infrastructure integrating NASDAQ and Bridgewise APIs, with Elasticsearch and Redis for data retrieval and caching.</li>
-          <li>Contributed to distributed backend services using FastAPI, Spring Boot, JPA and SQLAlchemy for service-to-service communication.</li>
-          <li>Worked with event-driven architecture using Apache Kafka, AWS SQS and Lambda for asynchronous processing.</li>
-          <li>Contributed to Order Management System services, integrating the ViewTrade broker and supporting order lifecycle and wallet workflows.</li>
-          <li>Improved application loading time by 30% through frontend optimization and API performance tuning, using Cursor and agentic workflows to speed up development.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <div class="sec-head"><h2>Projects</h2><span>built on my own</span></div>
-    <div class="projects">
-      <article class="proj">
-        <div>
-          <h3>LinkVerse</h3>
-          <p class="tag">Social networking platform</p>
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow reveal"><span class="dot"></span> Open to backend roles</p>
+          <h1 class="reveal">Hi, I'm <span class="grad">Akash Chaudhary</span>.</h1>
+          <p class="typing reveal">I build <span id="typed"></span><span class="caret">|</span></p>
+          <p class="lead reveal">
+            Backend-focused Software Engineer working with Java, Spring Boot, FastAPI, Kafka, Redis and AWS.
+            I've contributed to production fintech systems and I'm now building hands-on with GenAI, RAG and LLMs.
+          </p>
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn primary">View Projects</a>
+            <a href="#contact" class="btn ghost">Get in touch</a>
+          </div>
+          <div class="socials reveal">
+            <a href="https://github.com/codewithAkash1326" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/akash1326" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="mailto:akashchaudhary48898@gmail.com">Email</a>
+          </div>
         </div>
-        <ul>
-          <li>LinkedIn-style platform on <b>microservices</b>: API Gateway, User, Post, Feed, Search and Notification services.</li>
-          <li><b>Kafka</b> for asynchronous communication between services.</li>
-          <li>Gateway handles <b>JWT auth</b>, routing, user-context propagation and <b>Redis rate limiting</b>.</li>
-          <li>Feeds use <b>Redis with fan-out-on-write</b> to avoid repeated database queries.</li>
-          <li><b>Elasticsearch</b> for people and post search, <b>S3</b> for images, and a separate <b>MySQL</b> database per service.</li>
-        </ul>
-        <div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">MySQL</span><span class="chip">Redis</span><span class="chip">Kafka</span><span class="chip">Elasticsearch</span></div>
-        <a class="link" href="https://github.com/codewithAkash1326/Linkverse" target="_blank" rel="noopener">github.com/codewithAkash1326/Linkverse →</a>
-      </article>
-      <article class="proj">
-        <div>
-          <h3>Screenshot Organizer</h3>
-          <p class="tag">Cross-platform mobile app</p>
-        </div>
-        <ul>
-          <li>Built with <b>Flutter, FastAPI and PostgreSQL</b>, with Supabase cloud integration.</li>
-          <li>Email sign-in and password recovery through <b>Firebase Authentication</b>.</li>
-          <li><b>OCR text extraction</b> with automatic tag generation to categorize images.</li>
-          <li><b>Tag-based search</b> for quick retrieval of stored screenshots.</li>
-        </ul>
-        <div class="chips"><span class="chip">Flutter</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">Firebase</span><span class="chip">Supabase</span></div>
-        <a class="link" href="https://github.com/codewithAkash1326/ScreenshortManager" target="_blank" rel="noopener">github.com/codewithAkash1326/ScreenshortManager →</a>
-      </article>
-    </div>
-  </section>
 
-  <section>
-    <div class="two">
-      <div>
-        <div class="sec-head"><h2>Education</h2></div>
-        <div class="edu">
-          <div><b>B.E., Computer Science Engineering</b><span>Chitkara University, Chandigarh</span><span>Jul 2022 – Jun 2026 · CGPA 8.73/10</span></div>
-          <div><b>Higher Secondary</b><span>Barsati Yadav Intermediate College, Uttar Pradesh</span><span>2021 · 75.4%</span></div>
+        <div class="terminal reveal" aria-hidden="true">
+          <div class="term-bar">
+            <i></i><i></i><i></i>
+            <span>akash@backend: ~</span>
+          </div>
+          <pre class="term-body"><span class="c-mute">$</span> whoami
+<span class="c-acc">akash-chaudhary</span> // backend engineer
+
+<span class="c-mute">$</span> cat stack.json
+{
+  <span class="c-key">"languages"</span>: [<span class="c-str">"Java"</span>, <span class="c-str">"Python"</span>, <span class="c-str">"C++"</span>],
+  <span class="c-key">"backend"</span>:   [<span class="c-str">"Spring Boot"</span>, <span class="c-str">"FastAPI"</span>],
+  <span class="c-key">"messaging"</span>: [<span class="c-str">"Kafka"</span>, <span class="c-str">"SQS"</span>],
+  <span class="c-key">"data"</span>:      [<span class="c-str">"Redis"</span>, <span class="c-str">"Elasticsearch"</span>,
+                <span class="c-str">"PostgreSQL"</span>, <span class="c-str">"MongoDB"</span>],
+  <span class="c-key">"exploring"</span>: [<span class="c-str">"RAG"</span>, <span class="c-str">"LangChain"</span>, <span class="c-str">"MCP"</span>]
+}
+
+<span class="c-mute">$</span> <span class="caret">_</span></pre>
         </div>
       </div>
-      <div>
-        <div class="sec-head"><h2>Achievements</h2></div>
-        <ul class="ach">
-          <li>Solved 750+ Data Structures and Algorithms problems across LeetCode, GeeksforGeeks and Code360.</li>
-          <li>Completed the 100 Days of Code Challenge.</li>
-          <li>Completed the Supreme 2.0 DSA course from CodeHelp.</li>
-          <li>Earned a 4-Star C++ badge on HackerRank.</li>
-        </ul>
-        <div class="profiles">
-          <a class="btn" href="https://leetcode.com/u/sky_coder1326/" target="_blank" rel="noopener">LeetCode</a>
-          <a class="btn" href="https://www.geeksforgeeks.org/profile/akash1326" target="_blank" rel="noopener">GeeksforGeeks</a>
-          <a class="btn" href="https://www.naukri.com/code360/profile/311dd03d-7ba3-4fae-b146-c06eb66af2e3" target="_blank" rel="noopener">Code360</a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title reveal"><span>01.</span> About me</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a backend-focused engineer who enjoys designing systems that are decoupled, scalable and easy to reason about.
+              My go-to tools are <b>Java and Spring Boot</b>, with <b>FastAPI</b> for Python services, and <b>Kafka</b> for event-driven communication.
+            </p>
+            <p>
+              At <b>Appreciate Wealth</b> I worked on backend microservices for a multi-tenant B2B fintech platform: market data integrations,
+              order management workflows, and caching and search with Redis and Elasticsearch.
+            </p>
+            <p>
+              Outside work, I build side projects to learn by doing, from a LinkedIn-style microservices platform to a Flutter app.
+              Lately I've been exploring <b>GenAI</b>: LLMs, RAG, LangChain and MCP. I'm not an expert yet, but I'm learning and building every week.
+            </p>
+          </div>
+          <div class="about-card reveal">
+            <h3>Quick facts</h3>
+            <ul>
+              <li><em>Education</em> B.E. Computer Science, Chitkara University (2022 &ndash; 2026)</li>
+              <li><em>Focus</em> Backend, microservices, event-driven systems</li>
+              <li><em>Learning</em> GenAI, RAG, LangChain, MCP</li>
+              <li><em>Based in</em> Uttar Pradesh, India</li>
+            </ul>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="contact">
-    <div class="contact">
-      <div>
-        <h2>Looking for a backend engineer?</h2>
-        <p class="lede">I'm open to Backend and Software Engineer roles and can join immediately. Send me an email or a LinkedIn message.</p>
+    <!-- ============ SKILLS ============ -->
+    <section class="section alt" id="skills">
+      <div class="container">
+        <h2 class="section-title reveal"><span>02.</span> Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <h3>Languages</h3>
+            <div class="chips"><span>Java</span><span>Python</span><span>C++</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Backend &amp; APIs</h3>
+            <div class="chips"><span>Spring Boot</span><span>FastAPI</span><span>JPA</span><span>SQLAlchemy</span><span>REST APIs</span><span>JWT Auth</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Databases &amp; Caching</h3>
+            <div class="chips"><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Redis</span><span>Elasticsearch</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Messaging &amp; Cloud</h3>
+            <div class="chips"><span>Apache Kafka</span><span>AWS EC2</span><span>AWS S3</span><span>AWS Lambda</span><span>AWS SQS</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Architecture</h3>
+            <div class="chips"><span>Microservices</span><span>Event-Driven</span><span>API Gateway</span><span>Rate Limiting</span><span>System Design</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Frontend &amp; Tools</h3>
+            <div class="chips"><span>React.js</span><span>Flutter</span><span>Git</span><span>Docker</span><span>Cursor / agentic workflows</span></div>
+          </div>
+          <div class="skill-card wide reveal">
+            <h3>Generative AI <em class="tag">exploring</em></h3>
+            <div class="chips soft"><span>LLMs</span><span>RAG</span><span>LangChain</span><span>MCP</span><span>Embeddings</span><span>Vector Databases</span><span>Gemini API</span></div>
+          </div>
+        </div>
       </div>
-      <div class="rows">
-        <div class="row"><div><small>Email</small><span id="email">akashchaudhary48898@gmail.com</span></div><button class="copy" data-copy="akashchaudhary48898@gmail.com">Copy</button></div>
-        <div class="row"><div><small>Phone</small><span id="phone">+91 9305837897</span></div><button class="copy" data-copy="+91 9305837897">Copy</button></div>
-        <a class="row" href="https://linkedin.com/in/akash1326" target="_blank" rel="noopener"><div><small>LinkedIn</small><span>linkedin.com/in/akash1326</span></div><span>→</span></a>
-        <a class="row" href="https://github.com/codewithAkash1326/" target="_blank" rel="noopener"><div><small>GitHub</small><span>github.com/codewithAkash1326</span></div><span>→</span></a>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <footer><span>Akash Chaudhary</span><span>Uttar Pradesh, India</span></footer>
-</div>
-<script src="script.js"></script>
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <h2 class="section-title reveal"><span>03.</span> Experience</h2>
+        <div class="timeline">
+          <article class="job reveal">
+            <div class="job-head">
+              <div>
+                <h3>Software Engineer Intern</h3>
+                <p class="company">Appreciate Wealth &middot; Noida, India</p>
+              </div>
+              <span class="date">Aug 2025 &ndash; Jul 2026</span>
+            </div>
+            <ul>
+              <li>Contributed to <b>backend microservices</b> for the <b>US Stocks and Mutual Funds</b> product in a multi-tenant B2B fintech and digital wealth management platform, using FastAPI, Spring Boot, JPA and SQLAlchemy.</li>
+              <li>Built market data features integrating <b>NASDAQ and Bridgewise APIs</b>, using <b>Elasticsearch and Redis</b> for efficient retrieval and caching.</li>
+              <li>Implemented changes in <b>event-driven</b> services using <b>Kafka, AWS SQS and Lambda</b> for asynchronous processing and service-to-service communication.</li>
+              <li>Assisted with Order Management System services, including integration with the external broker <b>ViewTrade</b> and workflows for order lifecycle and wallet management.</li>
+              <li>Improved application loading time by <b>30%</b> through Flutter frontend optimization and API performance tuning.</li>
+              <li>Used <b>Cursor and agentic workflows</b> to speed up development and debugging.</li>
+            </ul>
+            <div class="chips small"><span>Spring Boot</span><span>FastAPI</span><span>Kafka</span><span>Redis</span><span>Elasticsearch</span><span>AWS SQS</span><span>Lambda</span><span>Flutter</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section alt" id="projects">
+      <div class="container">
+        <h2 class="section-title reveal"><span>04.</span> Projects</h2>
+
+        <div class="filters reveal" id="filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="backend">Backend</button>
+          <button class="filter" data-filter="ai">AI</button>
+          <button class="filter" data-filter="fullstack">Full-stack</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+
+          <!-- LinkVerse -->
+          <article class="project featured reveal" data-cat="backend fullstack">
+            <div class="project-top">
+              <span class="badge">Featured &middot; Backend</span>
+              <div class="links">
+                <a href="https://github.com/codewithAkash1326/Linkverse" target="_blank" rel="noopener">GitHub &#8599;</a>
+              </div>
+            </div>
+            <h3>LinkVerse <small>Social Networking Platform</small></h3>
+            <p class="desc">A LinkedIn-style platform built on a microservices architecture with an API Gateway and separate User, Post, Feed, Search and Notification services.</p>
+
+            <div class="arch" aria-label="Architecture overview">
+              <div class="arch-row"><div class="node client">Client</div></div>
+              <div class="arch-arrow">&darr;</div>
+              <div class="arch-row"><div class="node gw">API Gateway<br /><small>JWT &middot; Routing &middot; Redis rate limit</small></div></div>
+              <div class="arch-arrow">&darr;</div>
+              <div class="arch-row services">
+                <div class="node">User</div>
+                <div class="node">Post</div>
+                <div class="node">Feed</div>
+                <div class="node">Search</div>
+                <div class="node">Notification</div>
+              </div>
+              <div class="arch-arrow">&updownarrow;</div>
+              <div class="arch-row"><div class="node kafka">Apache Kafka &mdash; event bus</div></div>
+              <div class="arch-row stores">
+                <div class="node store">MySQL</div>
+                <div class="node store">Redis</div>
+                <div class="node store">Elasticsearch</div>
+                <div class="node store">AWS S3</div>
+              </div>
+            </div>
+
+            <ul class="points">
+              <li><b>Event-driven</b> communication with Apache Kafka, reducing coupling and enabling independent scaling.</li>
+              <li>Centralized <b>API Gateway</b> handling JWT authentication, routing, user-context propagation and <b>Redis-based rate limiting</b>.</li>
+              <li>Personalized feeds using <b>Redis with fan-out-on-write</b>, minimizing repeated database queries.</li>
+              <li>Datastore per service: MySQL, Elasticsearch for people and post search, Redis for rate limiting and feeds, S3 for images.</li>
+            </ul>
+            <div class="chips small"><span>Java</span><span>Spring Boot</span><span>Kafka</span><span>Redis</span><span>Elasticsearch</span><span>MySQL</span><span>AWS S3</span></div>
+          </article>
+
+          <!-- AI Resume Analyzer -->
+          <article class="project reveal" data-cat="ai fullstack">
+            <div class="project-top">
+              <span class="badge ai">AI &middot; Full-stack</span>
+              <div class="links">
+                <a href="https://github.com/codewithAkash1326/AI-Resume-Analyser" target="_blank" rel="noopener">GitHub &#8599;</a>
+                <a href="https://ai-resume-analyser-two-nu.vercel.app" target="_blank" rel="noopener">Live &#8599;</a>
+              </div>
+            </div>
+            <h3>AI Resume Analyzer</h3>
+            <p class="desc">A full-stack MERN app that evaluates resumes with the Gemini API and gives actionable feedback.</p>
+            <ul class="points">
+              <li>Secure user authentication, resume upload and persistent analysis history.</li>
+              <li>AI-based evaluation of <b>ATS compatibility</b>, keyword optimization and skill gaps.</li>
+              <li>Interactive dashboard with analytics, score tracking and improvement recommendations.</li>
+            </ul>
+            <div class="chips small"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Gemini API</span></div>
+          </article>
+
+          <!-- Screenshot Organizer -->
+          <article class="project reveal" data-cat="backend fullstack">
+            <div class="project-top">
+              <span class="badge">Mobile &middot; Backend</span>
+              <div class="links">
+                <a href="https://github.com/codewithAkash1326/ScreenshotManager" target="_blank" rel="noopener">GitHub &#8599;</a>
+              </div>
+            </div>
+            <h3>Screenshot Organizer App</h3>
+            <p class="desc">A cross-platform app that automatically organizes and makes screenshots searchable.</p>
+            <ul class="points">
+              <li>Flutter client with a <b>FastAPI</b> and <b>PostgreSQL</b> backend and Supabase cloud integration.</li>
+              <li>Email sign-in and password recovery with <b>Firebase Authentication</b>.</li>
+              <li><b>OCR-based text extraction</b> with automatic tag generation for image categorization.</li>
+              <li>Tag-based search for fast retrieval of stored screenshots.</li>
+            </ul>
+            <div class="chips small"><span>Flutter</span><span>FastAPI</span><span>PostgreSQL</span><span>Firebase</span><span>Supabase</span></div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GENAI ============ -->
+    <section class="section" id="genai">
+      <div class="container">
+        <h2 class="section-title reveal"><span>05.</span> Exploring GenAI</h2>
+        <p class="section-sub reveal">
+          I'm learning how to bring LLMs into backend systems. Here's where I am today: honest about being early, and building as I learn.
+        </p>
+        <div class="genai-grid">
+          <div class="gen-card reveal">
+            <div class="gen-icon">&#9881;</div>
+            <h3>Building with LLMs</h3>
+            <p>Integrated the Gemini API into a full-stack app for resume evaluation, covering prompt design and structured responses.</p>
+            <span class="level">Hands-on</span>
+          </div>
+          <div class="gen-card reveal">
+            <div class="gen-icon">&#128269;</div>
+            <h3>RAG &amp; Vector Search</h3>
+            <p>Learning embeddings, vector databases and retrieval pipelines. My Elasticsearch and Redis background helps me connect the dots.</p>
+            <span class="level">Learning</span>
+          </div>
+          <div class="gen-card reveal">
+            <div class="gen-icon">&#9939;</div>
+            <h3>LangChain</h3>
+            <p>Exploring chains and retrieval workflows to orchestrate LLM calls inside backend services.</p>
+            <span class="level">Learning</span>
+          </div>
+          <div class="gen-card reveal">
+            <div class="gen-icon">&#128268;</div>
+            <h3>MCP</h3>
+            <p>Getting familiar with the Model Context Protocol, and how tools and data sources can be exposed to AI agents.</p>
+            <span class="level">Exploring</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS ============ -->
+    <section class="section alt" id="achievements">
+      <div class="container">
+        <h2 class="section-title reveal"><span>06.</span> Achievements &amp; Education</h2>
+        <div class="two-col">
+          <div class="panel reveal">
+            <h3>Problem solving</h3>
+            <ul class="plain">
+              <li><b>750+ DSA problems</b> solved across LeetCode, GeeksforGeeks and Code360.</li>
+              <li>100 Days of Code challenge completed.</li>
+              <li>Supreme 2.0 DSA course (CodeHelp).</li>
+              <li>4-Star C++ badge on HackerRank.</li>
+            </ul>
+            <div class="profile-links">
+              <a href="https://leetcode.com/u/sky_coder1326/" target="_blank" rel="noopener">LeetCode</a>
+              <a href="https://www.geeksforgeeks.org/profile/akash1326" target="_blank" rel="noopener">GeeksforGeeks</a>
+              <a href="https://www.naukri.com/code360/profile/311dd03d-7ba3-4fae-b146-c06eb66af2e3" target="_blank" rel="noopener">Code360</a>
+            </div>
+          </div>
+          <div class="panel reveal">
+            <h3>Education</h3>
+            <div class="edu">
+              <b>B.E. in Computer Science</b>
+              <span>Chitkara University, Chandigarh</span>
+              <em>Jul 2022 &ndash; Jun 2026 &middot; CGPA 8.73/10</em>
+            </div>
+            <div class="edu">
+              <b>Higher Secondary</b>
+              <span>Barsati Yadav Intermediate College, Uttar Pradesh</span>
+              <em>2021 &middot; 75.4%</em>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container contact">
+        <h2 class="section-title center reveal"><span>07.</span> Let's work together</h2>
+        <p class="section-sub center reveal">
+          I'm looking for backend engineering opportunities. If you have a role, a project or just want to talk systems, my inbox is open.
+        </p>
+        <div class="contact-cta reveal">
+          <a class="btn primary big" href="mailto:akashchaudhary48898@gmail.com">akashchaudhary48898@gmail.com</a>
+        </div>
+        <div class="socials center reveal">
+          <a href="https://github.com/codewithAkash1326" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/akash1326" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://leetcode.com/u/sky_coder1326/" target="_blank" rel="noopener">LeetCode</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Akash Chaudhary. Built with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">&uarr;</button>
+
+  <script src="script.js"></script>
 </body>
 </html>
